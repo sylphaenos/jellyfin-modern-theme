@@ -1,0 +1,34 @@
+{
+    "name": "Modern",
+    "palette": {
+        "WINDOW_BG": "0f1115",
+        "CARD_BG": "181b21",
+        "PANEL_BG": "1c1f26",
+        "PLACEHOLDER_BG": "22262e",
+        "BUTTON_BG": "252932",
+        "BUTTON_ACTIVE": "323743",
+        "ENTRY_BG": "1f232a",
+        "BORDER": "2c313a",
+        "TEXT_FG": "eef0f3",
+        "SUBTLE_FG": "9ba3ae",
+        "ACCENT": "00a4dc",
+        "ACCENT_HOVER": "33b8e6",
+        "ACCENT_SOFT": "0b3447",
+        "ACCENT_FG": "ffffff",
+        "PROGRESS_TRACK": "3a3f48"
+    },
+
+    "browse_bg": "#0f1115",
+    "rounded": true,
+    "badge_shadow": true,
+
+    "arrow_mode": "overlay",
+    "arrow_bg": "16181d",
+    "arrow_alpha": 200,
+
+    "window_gradient": [[0.0, "161a21"], [1.0, "0f1115"]],
+
+    "poster_scale": 1.15,
+    "base_size": 18,
+    "tile_landscape": [272, 153]
+}
